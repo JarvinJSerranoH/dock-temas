@@ -96,6 +96,4 @@ Después, *Usar ahora*.
 
 ## 5. Enviarlo a la galería
 
-Pendiente de definir (TBD): se hará con un *pull request* al repositorio de la galería, con la carpeta del tema en
-`galeria/temas/<id>/` (con `[info]` y `vista.png`) y, opcionalmente, el `.docktema` ya generado. Al publicarse, la página
-`galeria/sitio/index.html` y `galeria/temas.json` se actualizarán con él.
+Haz un *pull request* a https://github.com/JarvinJSerranoH/dock-temas con la carpeta del tema en `temas/<id>/` (con `[info]` y `vista.png`), su paquete en `paquetes/<id>.docktema` (generado con `tools/empaquetar-tema.py`) y su entrada en `temas.json`. Al aceptarse, aparece en la galería: https://jarvinjserranoh.github.io/dock-temas/
