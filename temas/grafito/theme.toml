@@ -1,0 +1,27 @@
+# Grafito (original): mate oscuro opaco, línea de luz arriba, sombra con contacto; la app activa lleva una barra con
+# el color de acento y los separadores son finos. La transparencia del usuario solo va del 86 % al 98 % de opacidad.
+tinte = "#17191C"
+transparencia = 0.94
+transparencia_rango = [0.86, 0.98]
+radio = 16
+sombra = 0.5
+sombra_difusion = 9
+sombra_contacto = 0.35
+marco_borde = ["#FFFFFF14"]
+marco_grosor = 1
+marco_brillo = 0.18
+marco_brillo_alto = 1
+indicador_activo_acento = true
+indicador_normal = "#FFFFFF80"
+indicador_tamano = [4, 3]
+indicador_activo_tamano = [20, 3]
+separador = "#FFFFFF24"
+separador_grosor = 1
+etiqueta_fondo = "#17191CF5"
+etiqueta_texto = "#E6E8EB"
+
+[info]
+nombre = "Grafito"
+autor = "Comunidad Dock"
+version = "1.0"
+descripcion = "Mate oscuro opaco con línea de luz arriba; la app activa lleva una barra con el color de acento."

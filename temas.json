@@ -1,0 +1,29 @@
+[
+  {
+    "id": "aero",
+    "nombre": "Aero",
+    "autor": "Comunidad Dock",
+    "version": "1.0",
+    "descripcion": "Cristal azul al estilo Windows 7, con brillo superior y resplandor cian bajo el ratón.",
+    "archivo": "paquetes/aero.docktema",
+    "vista": "temas/aero/vista.png"
+  },
+  {
+    "id": "grafito",
+    "nombre": "Grafito",
+    "autor": "Comunidad Dock",
+    "version": "1.0",
+    "descripcion": "Mate oscuro opaco con línea de luz arriba; la app activa lleva una barra con el color de acento.",
+    "archivo": "paquetes/grafito.docktema",
+    "vista": "temas/grafito/vista.png"
+  },
+  {
+    "id": "papel",
+    "nombre": "Papel",
+    "autor": "Comunidad Dock",
+    "version": "1.0",
+    "descripcion": "Marfil claro y opaco, con borde sutil; la app activa descansa sobre una base elevada con punto coral.",
+    "archivo": "paquetes/papel.docktema",
+    "vista": "temas/papel/vista.png"
+  }
+]

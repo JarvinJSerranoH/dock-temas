@@ -1,0 +1,33 @@
+# Aero (homenaje a Windows 7): cristal azul con brillo superior cortado al 50 %, borde blanco + línea azul interior,
+# resplandor cian amplio bajo el ratón, barritas luminosas y separador grabado con brillo. La imagen fija el material:
+# la transparencia del usuario no la cambia.
+radio = 10
+sombra = 0.55
+sombra_color = "#00143C"
+sombra_difusion = 8
+indicador = "#B4F0FF"
+indicador_normal = "#9BE4FFE6"
+indicador_atencion = "#FFB74D"
+indicador_tamano = [18, 3]
+indicador_activo_tamano = [26, 4]
+indicador_halo = 5
+resplandor_hover = "#5FE0FF"
+resplandor_tamano = 2.3
+etiqueta_fondo = "#123A78F0"
+# Cristal del Launchpad y Spotlight: el azul del vidrio de la barra.
+launchpad_tinte = "#1A60B7"
+etiqueta_texto = "#FFFFFF"
+separador = "#08245099"
+separador_brillo = "#FFFFFFB3"
+separador_grosor = 1
+
+[fondo_imagen]
+archivo = "fondo.png"
+margen = [22, 22, 22, 22]
+resolucion = 2
+
+[info]
+nombre = "Aero"
+autor = "Comunidad Dock"
+version = "1.0"
+descripcion = "Cristal azul al estilo Windows 7, con brillo superior y resplandor cian bajo el ratón."

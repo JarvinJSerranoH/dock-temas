@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Galería de temas del Dock</title>
+<style>
+  :root { color-scheme: light dark; --fondo: #f3f3f3; --tarjeta: #fff; --borde: #d9d9d9; --texto: #1b1b1b; --tenue: #5f5f5f; --acento: #0067c0; }
+  @media (prefers-color-scheme: dark) { :root { --fondo: #202020; --tarjeta: #2b2b2b; --borde: #3d3d3d; --texto: #f3f3f3; --tenue: #a6a6a6; --acento: #4cc2ff; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 15px/1.5 "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif; background: var(--fondo); color: var(--texto); }
+  header, main, footer { max-width: 980px; margin: 0 auto; padding: 0 20px; }
+  header { padding-top: 40px; }
+  h1 { margin: 0 0 6px; font-size: 30px; font-weight: 600; }
+  header p { margin: 0 0 24px; color: var(--tenue); max-width: 60ch; }
+  .rejilla { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; padding-bottom: 28px; }
+  .tema { background: var(--tarjeta); border: 1px solid var(--borde); border-radius: 12px; padding: 12px; display: flex; flex-direction: column; gap: 6px; }
+  .vista { border-radius: 8px; overflow: hidden; background: linear-gradient(135deg, #3b6fc1, #7a4fb3 55%, #d17a6b); aspect-ratio: 360 / 56; display: grid; }
+  .vista img { width: 100%; height: 100%; object-fit: contain; display: block; }
+  .tema h2 { margin: 4px 0 0; font-size: 18px; font-weight: 600; }
+  .tema .autor { color: var(--tenue); font-size: 13px; }
+  .tema p { margin: 0; flex: 1; }
+  a.boton { display: inline-block; align-self: flex-start; margin-top: 6px; padding: 6px 16px; border-radius: 6px; background: var(--acento); color: #fff; text-decoration: none; }
+  @media (prefers-color-scheme: dark) { a.boton { color: #000; } }
+  a.boton:hover { filter: brightness(1.1); }
+  a.boton:focus-visible { outline: 2px solid var(--texto); outline-offset: 2px; }
+  section.como { background: var(--tarjeta); border: 1px solid var(--borde); border-radius: 12px; padding: 4px 20px 12px; margin-bottom: 28px; }
+  section.como h2 { font-size: 18px; }
+  code { background: rgba(127,127,127,.18); padding: 1px 5px; border-radius: 4px; }
+  footer { padding-bottom: 40px; color: var(--tenue); font-size: 13px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Galería de temas del Dock</h1>
+  <p>Temas de la comunidad para cambiar el aspecto de la barra. Descarga el archivo <code>.docktema</code> y haz doble clic: el Dock te enseña el tema y lo instala.</p>
+</header>
+<main>
+  <div class="rejilla">
+    <article class="tema">
+      <div class="vista"><img src="./temas/aero/vista.png" alt="Vista previa del tema Aero" loading="lazy"></div>
+      <h2>Aero</h2>
+      <div class="autor">Comunidad Dock · v1.0</div>
+      <p>Cristal azul al estilo Windows 7, con brillo superior y resplandor cian bajo el ratón.</p>
+      <a class="boton" href="./paquetes/aero.docktema" download>Descargar</a>
+    </article>
+    <article class="tema">
+      <div class="vista"><img src="./temas/grafito/vista.png" alt="Vista previa del tema Grafito" loading="lazy"></div>
+      <h2>Grafito</h2>
+      <div class="autor">Comunidad Dock · v1.0</div>
+      <p>Mate oscuro opaco con línea de luz arriba; la app activa lleva una barra con el color de acento.</p>
+      <a class="boton" href="./paquetes/grafito.docktema" download>Descargar</a>
+    </article>
+    <article class="tema">
+      <div class="vista"><img src="./temas/papel/vista.png" alt="Vista previa del tema Papel" loading="lazy"></div>
+      <h2>Papel</h2>
+      <div class="autor">Comunidad Dock · v1.0</div>
+      <p>Marfil claro y opaco, con borde sutil; la app activa descansa sobre una base elevada con punto coral.</p>
+      <a class="boton" href="./paquetes/papel.docktema" download>Descargar</a>
+    </article>
+  </div>
+  <section class="como">
+    <h2>Cómo instalar un tema</h2>
+    <ol>
+      <li>Descarga el <code>.docktema</code>.</li>
+      <li>Haz doble clic en él (o ábrelo desde <em>Ajustes &gt; Apariencia &gt; Instalar tema desde archivo…</em>).</li>
+      <li>Revisa la tarjeta, pulsa <em>Instalar</em> y después <em>Usar ahora</em>.</li>
+    </ol>
+    <h2>Crear y enviar el tuyo</h2>
+    <p>Sigue la <a href="https://github.com/JarvinJSerranoH/dock-temas/blob/main/CREAR-TEMAS.md">guía para crear temas</a> y envía el tuyo con un <em>pull request</em> a <a href="https://github.com/JarvinJSerranoH/dock-temas">este repositorio</a>: añade su carpeta en <code>temas/</code>, su paquete en <code>paquetes/</code> y su entrada en <code>temas.json</code>.</p>
+  </section>
+</main>
+<footer>Los temas son solo colores, imágenes PNG y texto: no contienen código.</footer>
+</body>
+</html>

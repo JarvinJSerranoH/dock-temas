@@ -1,0 +1,30 @@
+# Papel (original, claro): marfil opaco, borde sutil, sombra en dos capas (contacto + difusa); la app activa descansa
+# sobre una base elevada con punto coral. La transparencia del usuario solo va del 96 % al 100 %.
+tinte = "#F7F5EF"
+transparencia = 1
+transparencia_rango = [0.96, 1.0]
+radio = 16
+sombra = 0.24
+sombra_color = "#1E2823"
+sombra_difusion = 10
+sombra_contacto = 0.3
+marco_borde = ["#28322D24"]
+marco_grosor = 1
+indicador = "#D6455D"
+indicador_normal = "#3B4A44"
+indicador_atencion = "#D6455D"
+indicador_tamano = [5, 5]
+indicador_activo_tamano = [6, 6]
+base_activa = "#E4DECF"
+base_activa_margen = 5
+separador = "#28322D40"
+separador_brillo = "#FFFFFFCC"
+separador_grosor = 1
+etiqueta_fondo = "#F7F5EFF2"
+etiqueta_texto = "#1E2823"
+
+[info]
+nombre = "Papel"
+autor = "Comunidad Dock"
+version = "1.0"
+descripcion = "Marfil claro y opaco, con borde sutil; la app activa descansa sobre una base elevada con punto coral."
